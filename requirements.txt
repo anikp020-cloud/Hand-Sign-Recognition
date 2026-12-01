@@ -1,0 +1,9 @@
+mediapipe
+opencv-python
+pandas
+scikit-learn
+joblib
+numpy
+PyQt5
+tensorflow  # only needed for the deep-learning notebook
+matplotlib
